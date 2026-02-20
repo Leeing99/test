@@ -1,0 +1,33 @@
+# Core dependencies for SPRED - Multi-Exchange Crypto Arbitrage System
+
+# Async programming
+aiohttp==3.9.1
+asyncio-mqtt==0.11.1
+
+# Data processing
+pandas==2.1.4
+numpy==1.24.3
+
+# Database (if using persistence)
+SQLAlchemy==2.0.23
+asyncpg==0.29.0
+aioredis==2.0.1
+
+# Configuration
+PyYAML==6.0.1
+
+# Logging and monitoring
+structlog==24.1.0
+prometheus-client==0.19.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Utilities
+python-dotenv==1.0.0
+click==8.1.7
+
+# Web framework (for optional UI)
+fastapi==0.104.1
+uvicorn==0.24.0
